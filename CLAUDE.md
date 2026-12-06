@@ -14,7 +14,7 @@ ruff check .                     # config in pyproject.toml (E, F, W, I, B; 120 
 pip install matplotlib && python delaunay.py [points.csv]   # demo plot, x,y,z per line
 ```
 
-CI (`.github/workflows/ci.yml`) runs ruff on 3.14 and pytest on 3.9 and 3.14.
+CI (`.github/workflows/ci.yml`) runs ruff on 3.15 and pytest on 3.9 and 3.15.
 
 ## Architecture
 
